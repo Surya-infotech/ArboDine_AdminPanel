@@ -18,7 +18,7 @@ const BusinessDetail = () => {
     useEffect(() => {
         const title = businessName
             ? `${businessName} - ${translations.businessdetails}`
-            : `${translations.businessdetails} | SavoryOps`;
+            : `${translations.businessdetails} | ArboDine`;
         document.title = title;
     }, [businessName, translations]);
 
