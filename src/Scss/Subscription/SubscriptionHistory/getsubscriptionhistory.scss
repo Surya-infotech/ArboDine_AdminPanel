@@ -11,7 +11,7 @@
 
         &.active-kpi {
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-            background: color-mix(in srgb, var(--primary-color, #10b981) 4%, var(--card-bg, #ffffff));
+            background: color-mix(in srgb, var(--primary-color, #102A43) 4%, var(--card-bg, #ffffff));
         }
 
         &:focus-visible {
@@ -105,9 +105,9 @@
                 letter-spacing: 0.4px;
 
                 &.paid {
-                    background-color: color-mix(in srgb, #059669 15%, transparent);
-                    color: #059669;
-                    border: 1px solid color-mix(in srgb, #059669 35%, transparent);
+                    background-color: color-mix(in srgb, #1D4268 15%, transparent);
+                    color: #1D4268;
+                    border: 1px solid color-mix(in srgb, #1D4268 35%, transparent);
                 }
 
                 &.free {
@@ -161,10 +161,10 @@
                 transition: all 0.2s ease;
 
                 &.view-icon {
-                    color: #2e7d32;
+                    color: #102A43;
 
                     &:hover {
-                        color: #1b5e20;
+                        color: #0B1E30;
                         background-color: rgba(0, 0, 0, 0.05);
                         transform: scale(1.1);
                     }

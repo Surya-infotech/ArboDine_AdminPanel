@@ -37,13 +37,13 @@
             white-space: nowrap;
 
             &.pill-live {
-                background: #ecfdf5;
-                color: #059669;
-                border: 1px solid rgba(5, 150, 105, 0.3);
+                background: #F7F5EF;
+                color: #1D4268;
+                border: 1px solid rgba(16, 42, 67, 0.3);
 
                 .pulsing-live-dot {
                     font-size: 10px !important;
-                    color: #10b981;
+                    color: #102A43;
                     animation: pulseDot 1.5s infinite;
                 }
             }

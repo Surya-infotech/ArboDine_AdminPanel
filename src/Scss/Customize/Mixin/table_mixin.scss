@@ -217,18 +217,18 @@
         &.revenue,
         &.positive,
         &.success {
-            border-left: 4px solid #10b981;
+            border-left: 4px solid #102A43;
             [dir="rtl"] &,
             body.rtl-mode & {
                 border-left: 1px solid var(--border-color, #e2e8f0);
-                border-right: 4px solid #10b981;
+                border-right: 4px solid #102A43;
             }
             .kpi-icon-box {
-                background: color-mix(in srgb, #10b981 12%, transparent);
-                color: #059669;
+                background: color-mix(in srgb, #102A43 12%, transparent);
+                color: #1D4268;
             }
             .kpi-value {
-                color: #10b981;
+                color: #102A43;
             }
         }
 

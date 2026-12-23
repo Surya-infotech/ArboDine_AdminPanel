@@ -149,7 +149,7 @@ body.rtl-mode {
                         display: inline-flex;
                         align-items: center;
                         gap: 0.3rem;
-                        color: var(--primary-color, #10b981);
+                        color: var(--primary-color, #102A43);
                         text-decoration: none;
                         font-weight: 500;
 
@@ -179,7 +179,7 @@ body.rtl-mode {
                 padding: 0.55rem 1.1rem;
                 border-radius: 8px;
                 border: none;
-                background-color: var(--primary-color, #10b981);
+                background-color: var(--primary-color, #102A43);
                 color: #ffffff;
                 font-size: 0.85rem;
                 font-weight: 600;
@@ -188,7 +188,7 @@ body.rtl-mode {
 
                 &:hover:not(:disabled) {
                     opacity: 0.9;
-                    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.25);
+                    box-shadow: 0 4px 12px rgba(16, 42, 67, 0.25);
                 }
 
                 &:disabled {
@@ -235,8 +235,8 @@ body.rtl-mode {
                     border-radius: 12px;
 
                     &.tag-active {
-                        background: #ecfdf5;
-                        color: #059669;
+                        background: #F7F5EF;
+                        color: #1D4268;
                     }
 
                     &.tag-warning {
@@ -330,11 +330,11 @@ body.rtl-mode {
             .onboarding-percent-badge {
                 font-size: 0.85rem;
                 font-weight: 700;
-                color: #059669;
-                background: #ecfdf5;
+                color: #1D4268;
+                background: #F7F5EF;
                 padding: 0.25rem 0.7rem;
                 border-radius: 20px;
-                border: 1px solid rgba(5, 150, 105, 0.2);
+                border: 1px solid rgba(16, 42, 67, 0.2);
             }
 
             .quota-tier-badge {
@@ -359,7 +359,7 @@ body.rtl-mode {
 
             .onboarding-progress-bar-fill {
                 height: 100%;
-                background: linear-gradient(90deg, #10b981 0%, #059669 100%);
+                background: linear-gradient(90deg, #102A43 0%, #1D4268 100%);
                 border-radius: 10px;
                 transition: width 0.4s ease;
             }
@@ -381,11 +381,11 @@ body.rtl-mode {
                 transition: background 0.15s;
 
                 &.completed {
-                    border-color: rgba(16, 185, 129, 0.25);
-                    background: rgba(16, 185, 129, 0.03);
+                    border-color: rgba(16, 42, 67, 0.25);
+                    background: rgba(16, 42, 67, 0.03);
 
                     .checklist-icon .icon-completed {
-                        color: #10b981;
+                        color: #102A43;
                         font-size: 1.35rem;
                     }
                 }
@@ -421,8 +421,8 @@ body.rtl-mode {
                     border-radius: 12px;
 
                     &.tag-done {
-                        background: #ecfdf5;
-                        color: #059669;
+                        background: #F7F5EF;
+                        color: #1D4268;
                     }
 
                     &.tag-wait {
@@ -471,7 +471,7 @@ body.rtl-mode {
 
                     .quota-bar-fill {
                         height: 100%;
-                        background: #10b981;
+                        background: #102A43;
                         border-radius: 6px;
                         transition: width 0.3s;
 
@@ -502,7 +502,7 @@ body.rtl-mode {
                     gap: 0.65rem;
 
                     .ssl-shield-icon {
-                        color: #059669;
+                        color: #1D4268;
                         font-size: 1.5rem;
                     }
 
@@ -535,8 +535,8 @@ body.rtl-mode {
                     transition: all 0.2s;
 
                     &:hover:not(:disabled) {
-                        border-color: var(--primary-color, #10b981);
-                        color: var(--primary-color, #10b981);
+                        border-color: var(--primary-color, #102A43);
+                        color: var(--primary-color, #102A43);
                     }
                 }
             }
@@ -566,20 +566,20 @@ body.rtl-mode {
                         }
 
                         &.dot-emerald {
-                            background: #10b981;
+                            background: #102A43;
                         }
                     }
 
                     &.pill-dns {
                         background: #f0fdf4;
-                        color: #15803d;
-                        border: 1px solid rgba(34, 197, 94, 0.2);
+                        color: #0B1E30;
+                        border: 1px solid rgba(16, 42, 67, 0.2);
                     }
 
                     &.pill-ssl {
-                        background: #ecfdf5;
-                        color: #047857;
-                        border: 1px solid rgba(16, 185, 129, 0.25);
+                        background: #F7F5EF;
+                        color: #0B1E30;
+                        border: 1px solid rgba(16, 42, 67, 0.25);
                     }
                 }
             }
@@ -759,8 +759,8 @@ body.rtl-mode {
     text-transform: capitalize;
 
     &.badge-stage-emerald {
-        background: #ecfdf5;
-        color: #047857;
+        background: #F7F5EF;
+        color: #0B1E30;
         border: 1px solid rgba(4, 120, 87, 0.25);
     }
 
@@ -806,13 +806,13 @@ body.rtl-mode {
     font-weight: 600;
 
     &.pill-live {
-        background: #ecfdf5;
-        color: #059669;
-        border: 1px solid rgba(5, 150, 105, 0.3);
+        background: #F7F5EF;
+        color: #1D4268;
+        border: 1px solid rgba(16, 42, 67, 0.3);
 
         .pulsing-live-dot {
             font-size: 0.65rem;
-            color: #10b981;
+            color: #102A43;
             animation: pulseDot 1.5s infinite;
         }
     }
@@ -930,7 +930,7 @@ body.rtl-mode {
                         }
 
                         &.selected {
-                            border-color: #10b981;
+                            border-color: #102A43;
                             background: #f0fdf4;
                         }
 

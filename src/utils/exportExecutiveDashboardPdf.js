@@ -53,10 +53,10 @@ export const exportExecutiveDashboardPdf = async ({
     container.style.boxSizing = 'border-box';
 
     container.innerHTML = `
-        <div style="border-bottom: 2px solid #10b981; padding-bottom: 16px; margin-bottom: 24px; display: flex; justify-content: space-between; align-items: flex-end;">
+        <div style="border-bottom: 2px solid #C6A15B; padding-bottom: 16px; margin-bottom: 24px; display: flex; justify-content: space-between; align-items: flex-end;">
             <div>
-                <h1 style="margin: 0; font-size: 24px; font-weight: 800; color: #0f172a; letter-spacing: -0.5px;">ArboDine SaaS</h1>
-                <p style="margin: 4px 0 0; font-size: 14px; font-weight: 600; color: #10b981; text-transform: uppercase; letter-spacing: 0.5px;">
+                <h1 style="margin: 0; font-size: 24px; font-weight: 800; color: #102A43; letter-spacing: -0.5px;">ArboDine SaaS</h1>
+                <p style="margin: 4px 0 0; font-size: 14px; font-weight: 600; color: #C6A15B; text-transform: uppercase; letter-spacing: 0.5px;">
                     ${escapeHtml(translations.executivereporttitle)}
                 </p>
             </div>
@@ -66,14 +66,14 @@ export const exportExecutiveDashboardPdf = async ({
         </div>
 
         <div style="margin-bottom: 22px;">
-            <h2 style="font-size: 13px; text-transform: uppercase; letter-spacing: 0.5px; color: #475569; margin: 0 0 10px; font-weight: 700; border-left: 3px solid #10b981; padding-left: 8px;">
+            <h2 style="font-size: 13px; text-transform: uppercase; letter-spacing: 0.5px; color: #475569; margin: 0 0 10px; font-weight: 700; border-left: 3px solid #102A43; padding-left: 8px;">
                 ${escapeHtml(translations.saasgrowthsection)}
             </h2>
             <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;">
                 <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 10px 14px;">
                     <span style="font-size: 11px; color: #64748b; font-weight: 600; text-transform: uppercase;">${escapeHtml(translations.mrrlabel)} (${escapeHtml(translations.runrate)})</span>
                     <div style="font-size: 18px; font-weight: 800; color: #0f172a; margin-top: 2px;">${escapeHtml(mrrVal)}</div>
-                    <span style="font-size: 10px; color: #10b981;">${escapeHtml(translations.arrlabel)}: ${escapeHtml(arrVal)}</span>
+                    <span style="font-size: 10px; color: #102A43;">${escapeHtml(translations.arrlabel)}: ${escapeHtml(arrVal)}</span>
                 </div>
                 <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 10px 14px;">
                     <span style="font-size: 11px; color: #64748b; font-weight: 600; text-transform: uppercase;">${escapeHtml(translations.arpulabel)} (${escapeHtml(translations.peraccount)})</span>
@@ -83,7 +83,7 @@ export const exportExecutiveDashboardPdf = async ({
                 <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 10px 14px;">
                     <span style="font-size: 11px; color: #64748b; font-weight: 600; text-transform: uppercase;">${escapeHtml(translations.nrr)}</span>
                     <div style="font-size: 18px; font-weight: 800; color: #0f172a; margin-top: 2px;">${escapeHtml(nrrVal)}</div>
-                    <span style="font-size: 10px; color: ${saasMetrics?.nrr >= 100 ? '#10b981' : '#f59e0b'};">${escapeHtml(saasMetrics?.nrr >= 100 ? translations.expansionphase : translations.contraction)}</span>
+                    <span style="font-size: 10px; color: ${saasMetrics?.nrr >= 100 ? '#102A43' : '#f59e0b'};">${escapeHtml(saasMetrics?.nrr >= 100 ? translations.expansionphase : translations.contraction)}</span>
                 </div>
                 <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 10px 14px;">
                     <span style="font-size: 11px; color: #64748b; font-weight: 600; text-transform: uppercase;">${escapeHtml(translations.churnrate)}</span>
@@ -118,7 +118,7 @@ export const exportExecutiveDashboardPdf = async ({
                 <tbody>
                     <tr>
                         <td style="padding: 8px 12px; border-bottom: 1px solid #e2e8f0; font-weight: 600;">${escapeHtml(translations.grossplatformrevenue)}</td>
-                        <td style="padding: 8px 12px; border-bottom: 1px solid #e2e8f0; text-align: right; font-weight: 700; color: #10b981;">${escapeHtml(totalRevVal)}</td>
+                        <td style="padding: 8px 12px; border-bottom: 1px solid #e2e8f0; text-align: right; font-weight: 700; color: #102A43;">${escapeHtml(totalRevVal)}</td>
                         <td style="padding: 8px 12px; border-bottom: 1px solid #e2e8f0; color: #64748b;">${escapeHtml(translations.grossrevenuedesc)}</td>
                     </tr>
                     <tr style="background: #fafafa;">
@@ -159,7 +159,7 @@ export const exportExecutiveDashboardPdf = async ({
                                 <span style="background: #e0f2fe; color: #0369a1; padding: 2px 6px; border-radius: 4px; font-weight: 600;">${escapeHtml(r.planName)}</span>
                             </td>
                             <td style="padding: 6px 10px; border-bottom: 1px solid #e2e8f0; text-align: center;">${r.branchCount || 0}</td>
-                            <td style="padding: 6px 10px; border-bottom: 1px solid #e2e8f0; text-align: right; font-weight: 700; color: #10b981;">${escapeHtml(formatCurrency(r.totalSpent, currencyDetails))}</td>
+                            <td style="padding: 6px 10px; border-bottom: 1px solid #e2e8f0; text-align: right; font-weight: 700; color: #102A43;">${escapeHtml(formatCurrency(r.totalSpent, currencyDetails))}</td>
                         </tr>
                     `).join('')}
                 </tbody>

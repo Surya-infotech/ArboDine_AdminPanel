@@ -286,9 +286,9 @@
         border: 1px solid transparent;
 
         &--is-active {
-            background: color-mix(in srgb, #16a34a 18%, var(--page-color));
-            color: #15803d;
-            border-color: color-mix(in srgb, #16a34a 35%, transparent);
+            background: color-mix(in srgb, #102A43 18%, var(--page-color));
+            color: #0B1E30;
+            border-color: color-mix(in srgb, #102A43 35%, transparent);
         }
 
         &--is-expired {
@@ -494,7 +494,7 @@
 
         .subscriptiondetail-module-icon {
             font-size: 1.15rem !important;
-            color: #16a34a;
+            color: #102A43;
             flex-shrink: 0;
         }
 
@@ -512,9 +512,9 @@
             border-radius: 999px;
             font-size: 0.7rem;
             font-weight: 700;
-            background: color-mix(in srgb, #16a34a 12%, var(--page-color));
-            color: #15803d;
-            border: 1px solid color-mix(in srgb, #16a34a 24%, transparent);
+            background: color-mix(in srgb, #102A43 12%, var(--page-color));
+            color: #0B1E30;
+            border: 1px solid color-mix(in srgb, #102A43 24%, transparent);
         }
     }
 

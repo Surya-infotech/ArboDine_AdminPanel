@@ -307,7 +307,7 @@ const Dashboard = () => {
             subLabel: `${translations.arrlabel}: ${formatCurrency(saasMetrics.arr, currencyDetails)}`,
             chip: translations.runrate,
             chipType: "positive",
-            icon: <ShowChart className="saas-card-icon" style={{ color: "#10b981" }} />,
+            icon: <ShowChart className="saas-card-icon" style={{ color: "#102A43" }} />,
         },
         {
             label: translations.arrlabel,
@@ -334,7 +334,7 @@ const Dashboard = () => {
             subLabel: translations.retentionrate,
             chip: saasMetrics.nrr >= 100 ? translations.expansion : translations.contraction,
             chipType: saasMetrics.nrr >= 100 ? "positive" : "warning",
-            icon: <Autorenew className="saas-card-icon" style={{ color: saasMetrics.nrr >= 100 ? "#10b981" : "#f59e0b" }} />,
+            icon: <Autorenew className="saas-card-icon" style={{ color: saasMetrics.nrr >= 100 ? "#102A43" : "#f59e0b" }} />,
         },
         {
             label: translations.churnratelabel,
@@ -343,7 +343,7 @@ const Dashboard = () => {
             subLabel: `${saasMetrics.cancelledSubscriptionCount} ${translations.cancellations}`,
             chip: saasMetrics.churnRate <= 5 ? translations.lowchurn : translations.highchurn,
             chipType: saasMetrics.churnRate <= 5 ? "positive" : "negative",
-            icon: <CancelOutlined className="saas-card-icon" style={{ color: saasMetrics.churnRate <= 5 ? "#10b981" : "#ef4444" }} />,
+            icon: <CancelOutlined className="saas-card-icon" style={{ color: saasMetrics.churnRate <= 5 ? "#102A43" : "#ef4444" }} />,
         },
         {
             label: translations.conversionlabel,
