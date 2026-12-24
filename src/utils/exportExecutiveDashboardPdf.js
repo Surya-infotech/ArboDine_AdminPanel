@@ -218,7 +218,7 @@ export const exportExecutiveDashboardPdf = async ({
         const pdfHeight = (canvas.height * pdfWidth) / canvas.width;
 
         pdf.addImage(imgData, 'PNG', 0, 0, pdfWidth, pdfHeight);
-        pdf.save(`SavoryOps_Executive_Summary_${now.toISOString().slice(0, 10)}.pdf`);
+        pdf.save(`ArboDine_Executive_Summary_${now.toISOString().slice(0, 10)}.pdf`);
     } finally {
         if (container.parentNode) {
             container.parentNode.removeChild(container);
