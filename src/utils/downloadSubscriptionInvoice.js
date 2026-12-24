@@ -437,7 +437,7 @@ function generateSubscriptionInvoiceStyles(theme) {
             text-transform: capitalize;
         }
         .invoice-wrapper .status-paid {
-            background-color: #28a745;
+            background-color: #102A43;
         }
         .invoice-wrapper .status-unpaid {
             background-color: #dc3545;
