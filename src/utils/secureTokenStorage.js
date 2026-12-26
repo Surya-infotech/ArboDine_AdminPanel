@@ -7,12 +7,12 @@
  */
 
 const COOKIE_SESSION_MARKER = "cookie_session";
-const AUTH_SYNC_CHANNEL = "savoryops_admin_auth_sync";
-export const AUTH_SESSION_SYNCED_EVENT = "savoryops:admin-session-synced";
-export const AUTH_SESSION_CLEARED_EVENT = "savoryops:admin-session-cleared";
+const AUTH_SYNC_CHANNEL = "arbodine_admin_auth_sync";
+export const AUTH_SESSION_SYNCED_EVENT = "arbodine:admin-session-synced";
+export const AUTH_SESSION_CLEARED_EVENT = "arbodine:admin-session-cleared";
 
 let syncConfig = {
-  adminTokenKey: "savoryopsadmin_token",
+  adminTokenKey: "arbodineadmin_token",
 };
 let authChannel = null;
 
@@ -51,7 +51,7 @@ const isBackendRequest = (url = "", backendUrl = "") => {
 };
 
 export const initSecureTokenStorage = ({
-  adminTokenKey = "savoryopsadmin_token",
+  adminTokenKey = "arbodineadmin_token",
   backendUrl = "",
 } = {}) => {
   if (typeof window === "undefined") return;
@@ -111,8 +111,8 @@ export const initSecureTokenStorage = ({
       }
     }
 
-    if (!window.__savoryopsAdminStorageProxied) {
-      window.__savoryopsAdminStorageProxied = true;
+    if (!window.__arbodineAdminStorageProxied) {
+      window.__arbodineAdminStorageProxied = true;
       const origProtoGet = Storage.prototype.getItem;
       const origProtoSet = Storage.prototype.setItem;
       const origProtoRemove = Storage.prototype.removeItem;
@@ -166,8 +166,8 @@ export const initSecureTokenStorage = ({
   }
 
   try {
-    if (window.__savoryopsAdminFetchWrapped) return;
-    window.__savoryopsAdminFetchWrapped = true;
+    if (window.__arbodineAdminFetchWrapped) return;
+    window.__arbodineAdminFetchWrapped = true;
 
     const baseFetch = window.fetch.bind(window);
     window.fetch = function (resource, config = {}) {

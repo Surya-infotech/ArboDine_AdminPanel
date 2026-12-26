@@ -8,7 +8,7 @@ import {
 const AuthContext = createContext();
 
 export const AuthProvider = ({ children }) => {
-    const tokenname = import.meta.env.VITE_AdminTOKEN_NAME || "savoryopsadmin_token";
+    const tokenname = import.meta.env.VITE_AdminTOKEN_NAME || "arbodineadmin_token";
 
     const [token, setToken] = useState(() => localStorage.getItem(tokenname));
     const [isAuthReady, setIsAuthReady] = useState(() => Boolean(localStorage.getItem(tokenname)));
@@ -16,7 +16,7 @@ export const AuthProvider = ({ children }) => {
     const storetoken = useCallback((serverToken) => {
         const value = serverToken || "cookie_session";
         localStorage.setItem(tokenname, value);
-        localStorage.setItem("savoryops_last_activity", String(Date.now()));
+        localStorage.setItem("arbodine_last_activity", String(Date.now()));
         setToken(value);
         setIsAuthReady(true);
     }, [tokenname]);
@@ -25,7 +25,7 @@ export const AuthProvider = ({ children }) => {
         const { localOnly = false } = options;
         setToken("");
         localStorage.removeItem(tokenname);
-        localStorage.removeItem("savoryops_last_activity");
+        localStorage.removeItem("arbodine_last_activity");
         if (localOnly) return;
 
         const backendPath = import.meta.env.VITE_BACKEND_URL;
