@@ -38,7 +38,7 @@ export default defineConfig({
     proxy: {
       // Same-origin proxy so invoice PDF can load S3 theme logos without bucket CORS.
       '/media-proxy': {
-        target: 'https://savoryops.s3.ap-south-1.amazonaws.com',
+        target: 'https://arbodine-images.s3.ap-south-1.amazonaws.com',
         changeOrigin: true,
         rewrite: (path) => path.replace(/^\/media-proxy/, ''),
       },
