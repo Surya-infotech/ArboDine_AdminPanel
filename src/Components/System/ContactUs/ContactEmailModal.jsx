@@ -338,7 +338,7 @@ const ContactEmailModal = ({
                                         )}
                                     </div>
                                     <div className="preview-footer-note">
-                                        &copy; {new Date().getFullYear()} ArboDine Technologies. {translations.replyto} info@arbodine.com
+                                        &copy; {new Date().getFullYear()} ARBORDY BUSINESS SOLUTIONS LLP. {translations.replyto} info@arbodine.com | +91 9028376829
                                     </div>
                                 </div>
                             )}
