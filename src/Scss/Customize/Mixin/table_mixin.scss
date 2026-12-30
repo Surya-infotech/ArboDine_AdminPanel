@@ -217,18 +217,18 @@
         &.revenue,
         &.positive,
         &.success {
-            border-left: 4px solid #102A43;
+            border-left: 4px solid #9B4948;
             [dir="rtl"] &,
             body.rtl-mode & {
                 border-left: 1px solid var(--border-color, #e2e8f0);
-                border-right: 4px solid #102A43;
+                border-right: 4px solid #9B4948;
             }
             .kpi-icon-box {
-                background: color-mix(in srgb, #102A43 12%, transparent);
-                color: #1D4268;
+                background: color-mix(in srgb, #9B4948 12%, transparent);
+                color: #B55F5E;
             }
             .kpi-value {
-                color: #102A43;
+                color: #9B4948;
             }
         }
 
@@ -301,18 +301,18 @@
                 }
             }
             &:nth-child(4n + 2) {
-                border-left: 4px solid #102A43;
+                border-left: 4px solid #9B4948;
                 [dir="rtl"] &,
                 body.rtl-mode & {
                     border-left: 1px solid var(--border-color, #e2e8f0);
-                    border-right: 4px solid #102A43;
+                    border-right: 4px solid #9B4948;
                 }
                 .kpi-icon-box {
-                    background: color-mix(in srgb, #102A43 12%, transparent);
-                    color: #102A43;
+                    background: color-mix(in srgb, #9B4948 12%, transparent);
+                    color: #9B4948;
                 }
                 .kpi-value {
-                    color: #102A43;
+                    color: #9B4948;
                 }
             }
             &:nth-child(4n + 3) {

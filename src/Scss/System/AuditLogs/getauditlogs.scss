@@ -68,8 +68,8 @@
             }
 
             &--exports {
-                background: #D8E2EC;
-                color: #0B1E30;
+                background: #EAD5D5;
+                color: #743332;
             }
 
             &--system {
@@ -100,9 +100,9 @@
         }
 
         .action-details-btn {
-            background: color-mix(in srgb, var(--primary-color, #102A43) 12%, transparent);
-            color: var(--primary-color, #102A43);
-            border: 1px solid color-mix(in srgb, var(--primary-color, #102A43) 32%, transparent);
+            background: color-mix(in srgb, var(--primary-color, #9B4948) 12%, transparent);
+            color: var(--primary-color, #9B4948);
+            border: 1px solid color-mix(in srgb, var(--primary-color, #9B4948) 32%, transparent);
             padding: 5px 12px;
             border-radius: 6px;
             font-size: 12px;
@@ -115,7 +115,7 @@
             gap: 4px;
 
             &:hover {
-                background: var(--primary-color, #102A43);
+                background: var(--primary-color, #9B4948);
                 color: #ffffff;
             }
         }
@@ -171,8 +171,8 @@
         width: 42px;
         height: 42px;
         border-radius: 10px;
-        background: color-mix(in srgb, var(--primary-color, #102A43) 14%, transparent);
-        color: var(--primary-color, #102A43);
+        background: color-mix(in srgb, var(--primary-color, #9B4948) 14%, transparent);
+        color: var(--primary-color, #9B4948);
         display: flex;
         align-items: center;
         justify-content: center;
@@ -239,7 +239,7 @@
 
 .audit-description-box {
     background: #f1f5f9;
-    border-left: 4px solid var(--primary-color, #102A43);
+    border-left: 4px solid var(--primary-color, #9B4948);
     padding: 12px 16px;
     border-radius: 0 8px 8px 0;
 
@@ -435,7 +435,7 @@
         }
 
         &.after {
-            background: #102A43;
+            background: #9B4948;
         }
     }
 
@@ -500,14 +500,14 @@
 
     &--active {
         background: #F7F5EF;
-        color: #0B1E30;
+        color: #743332;
         border: 1px solid #DFC48C;
 
         .audit-diff-dot {
             width: 7px;
             height: 7px;
             border-radius: 50%;
-            background: #102A43;
+            background: #9B4948;
         }
     }
 
@@ -542,8 +542,8 @@
 
     &.after {
         background: #F7F5EF;
-        color: #0B1E30;
-        border: 1px solid #D8E2EC;
+        color: #743332;
+        border: 1px solid #EAD5D5;
     }
 
     &.code {

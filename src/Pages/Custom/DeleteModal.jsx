@@ -28,7 +28,7 @@ const DeleteModal = ({
                     <div className="modal-body">
                         {isLoading ? (
                             <div className="delete-modal-loader">
-                                <CircularProgress size={36} style={{ color: "var(--primary-color, #102A43)" }} />
+                                <CircularProgress size={36} style={{ color: "var(--primary-color, #9B4948)" }} />
                             </div>
                         ) : customMessage ? (
                             typeof customMessage === 'string' ? <p>{customMessage}</p> : customMessage

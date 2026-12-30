@@ -170,8 +170,8 @@
                 align-items: center;
                 gap: 2px;
                 background: #F7F5EF;
-                color: #1D4268;
-                border: 1px solid rgba(16, 42, 67, 0.25);
+                color: #B55F5E;
+                border: 1px solid rgba(155, 73, 72, 0.25);
                 border-radius: 12px;
                 padding: 2px 6px;
                 font-size: 10px;
@@ -194,7 +194,7 @@
 
                 .mini-progress-bar-fill {
                     height: 100%;
-                    background: #102A43;
+                    background: #9B4948;
                     border-radius: 4px;
                 }
             }
@@ -207,12 +207,12 @@
         }
 
         .btn-view-360 {
-            color: var(--primary-color, #102A43);
-            background: rgba(16, 42, 67, 0.08);
+            color: var(--primary-color, #9B4948);
+            background: rgba(155, 73, 72, 0.08);
             transition: all 0.2s;
 
             &:hover {
-                background: var(--primary-color, #102A43);
+                background: var(--primary-color, #9B4948);
                 color: #ffffff;
             }
         }

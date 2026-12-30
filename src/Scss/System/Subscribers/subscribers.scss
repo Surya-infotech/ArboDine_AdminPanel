@@ -81,7 +81,7 @@
                     gap: 6px;
                     padding: 8px 16px;
                     border-radius: var(--radius-sm, 8px);
-                    background-color: var(--primary-color, #102A43);
+                    background-color: var(--primary-color, #9B4948);
                     color: #ffffff;
                     border: none;
                     font-size: 13.5px;
@@ -91,9 +91,9 @@
                     white-space: nowrap;
 
                     &:hover {
-                        background-color: color-mix(in srgb, var(--primary-color, #102A43) 85%, black);
+                        background-color: color-mix(in srgb, var(--primary-color, #9B4948) 85%, black);
                         transform: translateY(-1px);
-                        box-shadow: 0 4px 10px rgba(16, 42, 67, 0.25);
+                        box-shadow: 0 4px 10px rgba(155, 73, 72, 0.25);
                     }
 
                     &:active {
